@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Interactive Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <canvas id="webgl-canvas"></canvas>
+        
+        <div class="content">
+            <header class="hero">
+                <h1 class="title">
+                    <span class="title-line">Welcome to the</span>
+                    <span class="title-line gradient-text">3D Experience</span>
+                </h1>
+                <p class="subtitle">Explore the intersection of design and technology</p>
+            </header>
+
+            <section class="info-cards">
+                <div class="card">
+                    <h3>Interactive</h3>
+                    <p>Move your mouse to control the camera and explore the 3D space</p>
+                </div>
+                <div class="card">
+                    <h3>Immersive</h3>
+                    <p>Experience smooth animations and dynamic lighting effects</p>
+                </div>
+                <div class="card">
+                    <h3>Modern</h3>
+                    <p>Built with cutting-edge web technologies and design principles</p>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>Scroll to explore • Move mouse to interact</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
